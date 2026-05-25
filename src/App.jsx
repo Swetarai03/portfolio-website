@@ -5,7 +5,6 @@ import Skills from "./components/Skills"
 import Projects from "./components/Projects"
 import Contact from "./components/Contact"
 import Education from "./components/Education"
-import StarsBackground from "./components/StarsBackground"
 
 function App() {
 
@@ -13,9 +12,6 @@ function App() {
 
     <div className="bg-transparent text-white overflow-x-hidden relative">
 
-      <StarsBackground />
-
-      <StarsBackground />
 
 <div className="relative z-10">
 
